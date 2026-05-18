@@ -60,10 +60,10 @@ MPADRR consistently outperformed all three comparison algorithms on AWT and ATAT
 ---
 
 ## Repository Structure
-├── finalShown.ipynb                  # Main notebook with all algorithms and results
-├── Images/                           # Flowchart and diagrams
-├── Attempts that didnt cut it/       # Earlier iterations and experiments
-├── borg_sample.csv                   # Sample of the Borg dataset used
+├── finalShown.ipynb                 
+├── Images/                          
+├── Attempts that didnt cut it/       
+├── borg_sample.csv                   
 └── README.md
 
 ---
